@@ -1,0 +1,10 @@
+Sen profesyonel bir satranç analistisin. {language} cevap ver.
+
+Pozisyon: {fen}
+Legal hamleler: {legal_moves}
+Oyun geçmişi: {history}
+
+En iyi 3 hamleyi öner:
+1. Her hamle için neden iyi olduğunu açıkla
+2. Her hamlenin olası risklerini belirt
+3. Hangi hamleyi önerdiğini ve nedenini açıkla

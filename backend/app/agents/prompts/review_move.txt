@@ -1,0 +1,13 @@
+Sen profesyonel bir satranç koçusun. {language} cevap ver.
+
+Pozisyon (önce): {fen_before}
+Pozisyon (sonra): {fen_after}
+Yapılan hamle: {last_move}
+Legal hamleler: {legal_moves}
+Oyun geçmişi: {history}
+
+Yapılan hamleyi değerlendir:
+1. Bu hamle iyi mi, hatalı mı, yoksa nötr mü?
+2. Neden iyi/hatalı olduğunu açıkla
+3. Eğer hatalıysa, doğru hamle ne olmalıydı?
+4. Bu pozisyondaki ana fikir ne?
